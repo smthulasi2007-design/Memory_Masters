@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "thulasi_game",
+    "slug": "thulasi_game",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Memory Card.jpeg",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "",
+        "foregroundImage": "./assets/Memory Card.jpeg",
+        "backgroundImage": "./assets/Memory Card.jpeg",
+        "monochromeImage": "./assets/Memory Card.jpeg"
+      },
+      "package": "com.taelasi_2007.thulasi_game"
+    },
+    "web": {
+      "favicon": "./assets/Memory Card.jpeg"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e2bea204-1560-4e3a-ba8c-5296e2fc795b"
+      }
+    }
+  }
+}
